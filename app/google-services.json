@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251726697831",
+    "project_id": "easy-chat-backend-5a578",
+    "storage_bucket": "easy-chat-backend-5a578.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251726697831:android:7c81264f9cef1529494bc2",
+        "android_client_info": {
+          "package_name": "com.example.easychat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm_jENzl2yJSEh-rO2Xun9cPNl38KYCaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
